@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q1",
+    "query": "What sustainability priorities are highlighted in Nestlé's reports?",
+    "expected_answer": "Nestlé's reports typically highlight priorities such as climate action, responsible sourcing, packaging, water stewardship, and social impact.",
+    "relevant_sources": ["nestle_annual_review_2024.pdf", "nestle_sustainability_report_2024.pdf"]
+  },
+  {
+    "id": "q2",
+    "query": "How does Nestlé describe digital transformation in its operations?",
+    "expected_answer": "Nestlé describes digital transformation through data-driven operations, modernization, technology adoption, and efficiency improvements across business processes.",
+    "relevant_sources": ["nestle_annual_review_2024.pdf", "nestle_annual_review_2023.pdf"]
+  },
+  {
+    "id": "q3",
+    "query": "Which reports mention responsible sourcing or supplier-related commitments?",
+    "expected_answer": "Nestlé's sustainability and annual reporting documents mention responsible sourcing, supplier standards, and procurement-related commitments.",
+    "relevant_sources": ["nestle_sustainability_report_2024.pdf", "nestle_annual_review_2024.pdf"]
+  },
+  {
+    "id": "q4",
+    "query": "What does Nestlé say about emissions, climate, or net zero goals?",
+    "expected_answer": "Nestlé's reports discuss emissions reduction, climate commitments, and progress toward net zero or related environmental targets.",
+    "relevant_sources": ["nestle_sustainability_report_2024.pdf", "nestle_annual_review_2024.pdf"]
+  },
+  {
+    "id": "q5",
+    "query": "Which reports mention packaging initiatives or waste reduction?",
+    "expected_answer": "Nestlé's sustainability-style reporting discusses packaging changes, recyclability, circularity, and waste-reduction initiatives.",
+    "relevant_sources": ["nestle_sustainability_report_2024.pdf"]
+  },
+  {
+    "id": "q6",
+    "query": "How does Nestlé describe resilience or supply chain challenges?",
+    "expected_answer": "Nestlé's reports discuss resilience in terms of sourcing, supply continuity, operational risk management, and adapting to external challenges.",
+    "relevant_sources": ["nestle_annual_review_2024.pdf", "nestle_annual_review_2023.pdf"]
+  },
+  {
+    "id": "q7",
+    "query": "What commitments are mentioned around water or agriculture?",
+    "expected_answer": "Nestlé's reporting often discusses water stewardship, regenerative agriculture, and related sustainability commitments.",
+    "relevant_sources": ["nestle_sustainability_report_2024.pdf", "nestle_annual_review_2024.pdf"]
+  },
+  {
+    "id": "q8",
+    "query": "What social or community impact themes appear in Nestlé's reports?",
+    "expected_answer": "Nestlé's reports commonly include themes such as nutrition, livelihoods, communities, workforce support, and shared value.",
+    "relevant_sources": ["nestle_annual_review_2024.pdf", "nestle_sustainability_report_2024.pdf"]
+  },
+  {
+    "id": "q9",
+    "query": "How do Nestlé's recent reports describe progress against sustainability goals?",
+    "expected_answer": "Recent Nestlé reports present updates on environmental and social targets, including progress, ongoing initiatives, and areas needing improvement.",
+    "relevant_sources": ["nestle_sustainability_report_2024.pdf", "nestle_annual_review_2024.pdf"]
+  },
+  {
+    "id": "q10",
+    "query": "Which themes are repeated across multiple Nestlé reports?",
+    "expected_answer": "Common repeated themes include sustainability, supply chain resilience, responsible sourcing, climate action, packaging, and operational transformation.",
+    "relevant_sources": ["nestle_annual_review_2024.pdf", "nestle_annual_review_2023.pdf", "nestle_sustainability_report_2024.pdf"]
+  }
+]

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+benchmark_detailed.csv
+benchmark_summary.csv
+.DS_Store
